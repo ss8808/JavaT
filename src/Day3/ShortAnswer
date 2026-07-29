@@ -1,0 +1,4 @@
+1) The method of B is executed when obj.show() is called. because even though obj is the reference of A,
+it is pointed to object of type B and since the method is overridden it calls B's.
+
+2) the decision on which method to call is made at runtime.
