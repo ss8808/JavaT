@@ -6,7 +6,7 @@ import java.util.Map;
 
 public class StudentMarks {
 
-    public static void addStudentMarks(HashMap<String, Integer> map,String name,int marks) throws InvalidMarksException {
+    public static void addStudentMarks(HashMap<String, Integer> map,String name,int marks)  {
         if (marks < 0 || marks > 100) {
             throw new InvalidMarksException("Invalid Marks for  "+ name+ ":"+marks+"must be between 0 and 100");
         }
